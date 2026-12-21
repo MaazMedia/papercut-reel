@@ -1,0 +1,428 @@
+[
+ {
+  "id": "01_most-powerful-claude-skill",
+  "title": "The most powerful Claude skill (full version)",
+  "style": "kallaway",
+  "ranges": [
+   [
+    9.3,
+    56.75
+   ]
+  ],
+  "hook_text": "99% of Claude|users miss this",
+  "cta_text": "Comment SKILL",
+  "panels": [
+   {
+    "from": "go from this",
+    "to": "never have to",
+    "img": "this_to_this"
+   },
+   {
+    "from": "plugged into",
+    "to": "working on",
+    "img": "directory"
+   },
+   {
+    "from": "say a",
+    "to": "you are in",
+    "img": "search"
+   },
+   {
+    "from": "downloads them",
+    "to": "your setup",
+    "img": "download"
+   },
+   {
+    "from": "even works",
+    "to": "already designed",
+    "img": "redesign"
+   }
+  ]
+ },
+ {
+  "id": "02_this-to-this-one-prompt",
+  "title": "This to this in one prompt",
+  "style": "hormozi",
+  "ranges": [
+   [
+    123.0,
+    144.95
+   ]
+  ],
+  "hook_text": "This to this|in one prompt",
+  "cta_text": "Comment SKILL",
+  "panels": [
+   {
+    "from": "this to this",
+    "to": "one prompt",
+    "img": "this_to_this"
+   },
+   {
+    "from": "say a",
+    "to": "exactly that",
+    "img": "search"
+   }
+  ]
+ },
+ {
+  "id": "03_stop-screenshotting",
+  "title": "Stop screenshotting websites for Claude",
+  "style": "kallaway",
+  "ranges": [
+   [
+    157.85,
+    184.65
+   ]
+  ],
+  "hook_text": "Stop screen-|shotting sites",
+  "cta_text": "Comment SKILL",
+  "panels": [
+   {
+    "from": "plugged into",
+    "to": "working on",
+    "img": "directory"
+   },
+   {
+    "from": "downloads them",
+    "to": "your setup",
+    "img": "download"
+   },
+   {
+    "from": "even works",
+    "to": "already built",
+    "img": "redesign"
+   }
+  ]
+ },
+ {
+  "id": "04_why-your-site-looks-generic",
+  "title": "Why your website looks like every other AI site",
+  "style": "hormozi",
+  "ranges": [
+   [
+    186.05,
+    208.05
+   ]
+  ],
+  "hook_text": "Your site looks|AI-made?",
+  "cta_text": "Comment SKILL",
+  "panels": [
+   {
+    "from": "plugged into",
+    "to": "award-winning websites",
+    "img": "directory"
+   },
+   {
+    "from": "say a",
+    "to": "exactly that",
+    "img": "search"
+   }
+  ]
+ },
+ {
+  "id": "05_99-percent-never-heard",
+  "title": "99% of Claude users never heard of this",
+  "style": "cinematic",
+  "ranges": [
+   [
+    210.95,
+    247.7
+   ]
+  ],
+  "hook_text": "99% have never|heard of this",
+  "cta_text": "Comment SKILL",
+  "panels": [
+   {
+    "from": "designs go",
+    "to": "this to this",
+    "img": "this_to_this"
+   },
+   {
+    "from": "plugged into",
+    "to": "award-winning websites",
+    "img": "directory"
+   },
+   {
+    "from": "downloads",
+    "to": "your setup",
+    "img": "download"
+   }
+  ]
+ },
+ {
+  "id": "06_send-to-your-web-designer-friend",
+  "title": "Send this to a friend who builds websites",
+  "style": "hormozi",
+  "ranges": [
+   [
+    248.5,
+    269.1
+   ]
+  ],
+  "hook_text": "Web designers|need this",
+  "cta_text": "Send to a friend",
+  "panels": [
+   {
+    "from": "plugged into",
+    "to": "working on",
+    "img": "directory"
+   },
+   {
+    "from": "downloads",
+    "to": "your setup",
+    "img": "download"
+   }
+  ],
+  "fixes": [
+   [
+    "a this claude skill",
+    "this Claude skill"
+   ]
+  ]
+ },
+ {
+  "id": "07_10-sales-call-questions",
+  "title": "10/10 questions to ask on your sales call",
+  "style": "kallaway",
+  "ranges": [
+   [
+    364.9,
+    403.4
+   ],
+   [
+    405.25,
+    407.6
+   ],
+   [
+    416.4,
+    421.2
+   ]
+  ],
+  "hook_text": "Ask these on|sales calls",
+  "cta_text": "Send to a friend",
+  "panels": [
+   {
+    "from": "ask them for one",
+    "to": "next week",
+    "img": "q1"
+   },
+   {
+    "from": "two",
+    "to": "them feel",
+    "img": "q2"
+   },
+   {
+    "from": "three",
+    "to": "conflicts later",
+    "img": "q3"
+   },
+   {
+    "from": "four",
+    "to": "benefit from it",
+    "img": "q4"
+   }
+  ],
+  "fixes": [
+   [
+    "ten questions",
+    "10/10 questions"
+   ]
+  ]
+ },
+ {
+  "id": "07b_10-10-sales-questions-listicle",
+  "title": "10/10 sales call questions (listicle style)",
+  "style": "tenten",
+  "ranges": [
+   [
+    364.9,
+    403.4
+   ],
+   [
+    405.25,
+    407.6
+   ],
+   [
+    416.4,
+    421.2
+   ]
+  ],
+  "hook_text": "",
+  "cta_text": "",
+  "panels": [
+   {
+    "from": "ask them for one",
+    "to": "next week",
+    "img": "q1"
+   },
+   {
+    "from": "two",
+    "to": "them feel",
+    "img": "q2"
+   },
+   {
+    "from": "three",
+    "to": "conflicts later",
+    "img": "q3"
+   },
+   {
+    "from": "four",
+    "to": "benefit from it",
+    "img": "q4"
+   }
+  ],
+  "header_title": "10/10 Sales Call Q's:",
+  "header_intro": "10/10 Sales|Call Q's",
+  "fixes": [
+   [
+    "ten questions",
+    "10/10 questions"
+   ]
+  ]
+ },
+ {
+  "id": "08_losing-high-budget-clients",
+  "title": "You're losing high-budget clients",
+  "style": "hormozi",
+  "ranges": [
+   [
+    427.6,
+    460.95
+   ]
+  ],
+  "hook_text": "You're losing|big clients",
+  "cta_text": "Save this",
+  "panels": [
+   {
+    "from": "ask them for one",
+    "to": "next week",
+    "img": "q1"
+   },
+   {
+    "from": "ask what frustrated",
+    "to": "them feel",
+    "img": "q2"
+   },
+   {
+    "from": "ask the end",
+    "to": "no conflicts",
+    "img": "q3"
+   },
+   {
+    "from": "don't ask",
+    "to": "benefit from it",
+    "img": "q4"
+   }
+  ]
+ },
+ {
+  "id": "09_sell-without-sounding-salesy",
+  "title": "Sell a new service without sounding salesy",
+  "style": "cinematic",
+  "ranges": [
+   [
+    482.74,
+    518.7
+   ]
+  ],
+  "hook_text": "Sell without|sounding salesy",
+  "cta_text": "Follow for more",
+  "panels": [
+   {
+    "from": "ask your client",
+    "to": "next week",
+    "img": "q1"
+   },
+   {
+    "from": "ask what the most",
+    "to": "them feel",
+    "img": "q2"
+   },
+   {
+    "from": "ask what the end",
+    "to": "no conflicts",
+    "img": "q3"
+   },
+   {
+    "from": "don't ask",
+    "to": "benefit from it",
+    "img": "q4"
+   }
+  ],
+  "fixes": [
+   [
+    "last question on this",
+    "The last question on this"
+   ]
+  ]
+ },
+ {
+  "id": "10_biggest-client-call",
+  "title": "On a sales call with your biggest client",
+  "style": "kallaway",
+  "ranges": [
+   [
+    537.85,
+    560.35
+   ],
+   [
+    575.6,
+    586.2
+   ]
+  ],
+  "hook_text": "Your biggest|client call",
+  "cta_text": "Send to a freelancer",
+  "panels": [
+   {
+    "from": "podcast",
+    "to": "next week",
+    "img": "q1"
+   },
+   {
+    "from": "ask what the most",
+    "to": "them feel",
+    "img": "q2"
+   },
+   {
+    "from": "ask what the end",
+    "to": "conflicts",
+    "img": "q3"
+   },
+   {
+    "from": "service",
+    "to": "benefit from this",
+    "img": "q4"
+   }
+  ]
+ },
+ {
+  "id": "11_stop-asking-are-you-interested",
+  "title": "Stop asking clients 'are you interested?'",
+  "style": "hormozi",
+  "ranges": [
+   [
+    602.5,
+    622.45
+   ],
+   [
+    623.95,
+    627.4
+   ]
+  ],
+  "hook_text": "Stop asking|this question",
+  "cta_text": "Send to a friend",
+  "panels": [
+   {
+    "from": "do you know",
+    "to": "yes to",
+    "img": "q4"
+   }
+  ],
+  "fixes": [
+   [
+    "launching an",
+    "launching an offer"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,17 @@
+BEATS = [
+    (0.00, 0.50, "split", "s_warp", "99% HAVE NEVER HEARD OF THIS"),
+    (0.50, 3.35, "split", "s_crowd", "99% HAVE NEVER HEARD OF THIS"),
+    (3.35, 5.75, "split", "s_hook", "MOST POWERFUL ONE I'VE SEEN"),
+    (5.75, 7.75, "full", "s_scan", "FINDS EVERY WEBSITE REFERENCE"),
+    (7.75, 9.60, "full", "s_orbit", "ANY REFERENCE YOU COULD THINK OF"),
+    (9.60, 11.15, "full", "s_thisthis", "FROM THIS TO THIS"),
+    (11.15, 12.35, "full", "s_ring", "PLUGGED INTO A DIRECTORY"),
+    (12.35, 14.05, "full", "s_galaxy", "1,000,000+ AWARD-WINNING SITES"),
+    (14.05, 15.85, "full", "s_phone", "SAY A GYM APP"),
+    (15.85, 19.85, "full", "s_house", "BEST REFERENCES FOR THAT MOMENT"),
+    (19.85, 22.35, "full", "s_earth", "THEN IT DOWNLOADS THEM"),
+    (22.35, 24.45, "full", "s_finder", "STRAIGHT INTO YOUR SETUP"),
+    (24.45, 27.15, "split", "s_redesign", "WORKS ON SITES YOU ALREADY BUILT"),
+    (27.15, 29.25, "split", "s_street", None),
+    (29.25, DUR, "speaker", None, None),
+]
